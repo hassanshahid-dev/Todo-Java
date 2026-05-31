@@ -73,6 +73,10 @@ All user actions are wrapped in try/catch blocks:
 
 <img width="451" height="403" alt="Screenshot 2026-05-31 at 7 04 48 PM" src="https://github.com/user-attachments/assets/5b274a76-6963-4dd0-a020-d73869d3e0ee" />
 
+### Unit Test
+
+<img width="421" height="489" alt="Screenshot 2026-05-31 at 7 13 16 PM" src="https://github.com/user-attachments/assets/4dd270e5-5c42-4ac6-8cb2-53df38396a27" />
+
 ---
 
 ## ⚙️ Setup Instructions
